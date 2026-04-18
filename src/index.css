@@ -38,10 +38,6 @@
 }
 
 @layer base {
-  :root, :host {
-    /* light variables already in :root above, but we will define them again or let them be */
-  }
-  
   .dark {
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;

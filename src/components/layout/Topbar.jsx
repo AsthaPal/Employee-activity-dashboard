@@ -1,11 +1,11 @@
-import { Search, Bell, Moon, Sun } from 'lucide-react';
-import { useDashboardStore } from '../../store/useDashboardStore';
-import { Avatar } from '../ui/Avatar';
-import { Button } from '../ui/Button';
+import { Search, Bell, Moon, Sun } from "lucide-react";
+import { useDashboardStore } from "../../store/useDashboardStore";
+import { Avatar } from "../ui/Avatar";
+import { Button } from "../ui/Button";
 
 export function Topbar() {
   const { theme, toggleTheme, notifications } = useDashboardStore();
-  const unreadCount = notifications.filter(n => !n.read).length;
+  const unreadCount = notifications.filter((n) => !n.read).length;
 
   return (
     <header className="flex h-16 items-center justify-between border-b bg-card px-6 text-card-foreground shadow-sm z-10">
@@ -20,9 +20,9 @@ export function Topbar() {
 
       <div className="flex items-center space-x-4">
         <Button variant="ghost" size="icon" onClick={toggleTheme}>
-          {theme === 'dark' ? <Sun size={20} /> : <Moon size={20} />}
+          {theme === "dark" ? <Sun size={20} /> : <Moon size={20} />}
         </Button>
-        
+
         <div className="relative">
           <Button variant="ghost" size="icon">
             <Bell size={20} />
@@ -33,18 +33,20 @@ export function Topbar() {
             </span>
           )}
         </div>
-        
+
         <div className="h-6 w-px bg-border mx-2"></div>
-        
+
         <div className="flex items-center space-x-3 cursor-pointer">
           <div className="hidden md:flex flex-col text-right">
             <span className="text-sm font-medium leading-none">Admin User</span>
-            <span className="text-xs text-muted-foreground">Director of Eng</span>
+            <span className="text-xs text-muted-foreground">
+              Director of Eng
+            </span>
           </div>
-          <Avatar 
-            src="https://i.pravatar.cc/150?u=admin" 
-            alt="Admin" 
-            status="online" 
+          <Avatar
+            src="https://i.pravatar.cc/150?u=admin"
+            alt="Admin"
+            status="online"
           />
         </div>
       </div>
