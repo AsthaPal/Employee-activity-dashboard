@@ -1,73 +1,59 @@
-# React + TypeScript + Vite
+# Remote Work Collaboration Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive, and interactive enterprise-grade dashboard designed for remote teams. This application provides real-time insights into team activity, task management, meeting schedules, and overall productivity analytics.
 
-Currently, two official plugins are available:
+## ✨ Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Real-Time Monitoring:** Simulated live tracking of team member statuses, online presence, and current activities.
+- **Task Management:** Track project progress, upcoming deadlines, and task assignments.
+- **Meeting Management:** View scheduled meetings and daily agendas at a glance.
+- **Dashboard Analytics:** Comprehensive data visualization using interactive charts to track productivity trends and team performance.
+- **Modern UI/UX:** A highly polished, responsive interface built with Tailwind CSS, featuring smooth micro-animations and a sleek dark/light aesthetic.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This project is built using a modern frontend stack to ensure high performance and an excellent developer experience:
 
-## Expanding the ESLint configuration
+- **Framework:** [React 19](https://react.dev/) powered by [Vite](https://vitejs.dev/) for lightning-fast HMR and optimized builds.
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/) for utility-first, highly customizable styling, along with `clsx` and `tailwind-merge` for dynamic class management.
+- **State Management:** [Zustand](https://github.com/pmndrs/zustand) for lightweight, fast, and scalable global state.
+- **Data Visualization:** [Recharts](https://recharts.org/) for building interactive and responsive charts.
+- **Animations:** [Framer Motion](https://www.framer.com/motion/) for smooth, declarative UI animations.
+- **Icons:** [Lucide React](https://lucide.dev/) for beautiful, consistent iconography.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Getting Started
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Prerequisites
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Ensure you have [Node.js](https://nodejs.org/) installed on your machine (v18 or higher is recommended).
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Installation
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **Clone the repository** (if applicable) or navigate to the project folder:
+   ```bash
+   cd "New folder" # or your project directory name
+   ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. **View the application:**
+   Open your browser and navigate to the URL provided in the terminal (usually `http://localhost:5173`).
+
+## 📜 Available Scripts
+
+In the project directory, you can run:
+
+- `npm run dev`: Starts the Vite development server.
+- `npm run build`: Builds the app for production to the `dist` folder.
+- `npm run preview`: Bootstraps a local web server to preview the production build.
+- `npm run lint`: Runs ESLint to find and fix problems in your code.
