@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Remote Work Collaboration Dashboard
 
 A modern, responsive, and interactive enterprise-grade dashboard designed for remote teams. This application provides real-time insights into team activity, task management, meeting schedules, and overall productivity analytics.
@@ -57,3 +58,6 @@ In the project directory, you can run:
 - `npm run build`: Builds the app for production to the `dist` folder.
 - `npm run preview`: Bootstraps a local web server to preview the production build.
 - `npm run lint`: Runs ESLint to find and fix problems in your code.
+=======
+
+>>>>>>> 274e35115631b78b093b2661b99de5fdb471b450
