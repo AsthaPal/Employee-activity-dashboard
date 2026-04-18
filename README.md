@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Remote Work Collaboration Dashboard
 
 A modern, responsive, and interactive enterprise-grade dashboard designed for remote teams. This application provides real-time insights into team activity, task management, meeting schedules, and overall productivity analytics.
@@ -10,6 +9,25 @@ A modern, responsive, and interactive enterprise-grade dashboard designed for re
 - **Meeting Management:** View scheduled meetings and daily agendas at a glance.
 - **Dashboard Analytics:** Comprehensive data visualization using interactive charts to track productivity trends and team performance.
 - **Modern UI/UX:** A highly polished, responsive interface built with Tailwind CSS, featuring smooth micro-animations and a sleek dark/light aesthetic.
+
+## 📁 Project Structure
+
+The project follows a modular architecture inside the `src` directory:
+
+```
+src/
+├── components/       # Reusable UI elements
+│   ├── dashboard/    # Dashboard-specific components (charts, stats, activity feeds)
+│   ├── layout/       # Application layout components (sidebar, header)
+│   └── ui/           # Generic UI components (buttons, inputs, cards)
+├── data/             # Mock data and static configurations
+├── store/            # Zustand state management slices
+├── types/            # TypeScript type definitions (if applicable)
+├── utils/            # Helper functions and utilities
+├── App.jsx           # Main application component routing
+├── index.css         # Global Tailwind CSS configurations and styles
+└── main.jsx          # Application entry point
+```
 
 ## 🛠️ Technologies Used
 
@@ -58,6 +76,3 @@ In the project directory, you can run:
 - `npm run build`: Builds the app for production to the `dist` folder.
 - `npm run preview`: Bootstraps a local web server to preview the production build.
 - `npm run lint`: Runs ESLint to find and fix problems in your code.
-=======
-
->>>>>>> 274e35115631b78b093b2661b99de5fdb471b450
