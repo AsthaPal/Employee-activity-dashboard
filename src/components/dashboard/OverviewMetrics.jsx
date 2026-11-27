@@ -25,14 +25,14 @@ export function OverviewMetrics() {
       title: "Online Members",
       value: `${metrics.onlineCount} / ${metrics.totalTeam}`,
       icon: Users,
-      trend: "+2 since yesterday",
+     
       color: "text-blue-500",
     },
     {
       title: "Total Focus Time",
       value: `${metrics.totalFocusTime}h`,
       icon: Clock,
-      trend: "Avg 4.5h per user",
+      trend: "Avg 3.88h per user",
       color: "text-purple-500",
     },
     {
@@ -46,7 +46,7 @@ export function OverviewMetrics() {
       title: "Task Completion",
       value: `${metrics.taskCompletionRate}%`,
       icon: CheckCircle,
-      trend: "+12% this week",
+      
       color: "text-green-500",
     },
   ];
